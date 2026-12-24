@@ -1,0 +1,7 @@
+[
+ {
+  "name": "Bleaching alerts",
+  "schedule": "Mondays 07:00 Europe/Amsterdam",
+  "prompt": "Check the public bleaching alert map for my three regions and tell me only what changed since last week."
+ }
+]

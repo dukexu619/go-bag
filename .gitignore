@@ -1,0 +1,12 @@
+# Your own book and exports are private. Never commit them here.
+/handover*/
+/my-*/
+/work/
+*.zip
+*.skill
+conversations.json
+memories.json
+!/examples/made-up-export/*.json
+__pycache__/
+*.pyc
+.DS_Store

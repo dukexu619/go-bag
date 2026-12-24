@@ -1,0 +1,641 @@
+[
+ {
+  "uuid": "10000000-0000-4000-8000-000000000003",
+  "name": "Setting up",
+  "summary": "",
+  "created_at": "2025-09-14T08:02:00Z",
+  "updated_at": "2025-09-14T08:02:20Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000004"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000001",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "hi. i study coral reefs at a small station. always reply in English please, Dutch is fine when i start in Dutch. for code: R. No Python unless there is no other way."
+     }
+    ],
+    "created_at": "2025-09-14T08:02:00Z",
+    "updated_at": "2025-09-14T08:02:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000002",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000001",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Understood. English by default, Dutch when you start in Dutch, and R with the tidyverse for code."
+     }
+    ],
+    "created_at": "2025-09-14T08:02:20Z",
+    "updated_at": "2025-09-14T08:02:20Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000007",
+  "name": "Site count for the reef paper",
+  "summary": "",
+  "created_at": "2025-10-20T09:10:00Z",
+  "updated_at": "2025-10-20T09:10:30Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000008"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000005",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "we have 24 sites. ask me first before you remove any data or change a statistical method. file names and formatting you can decide yourself, just mention it"
+     }
+    ],
+    "created_at": "2025-10-20T09:10:00Z",
+    "updated_at": "2025-10-20T09:10:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000006",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000005",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Got it: 24 sites, and I will check with you before removing data or changing a method."
+     }
+    ],
+    "created_at": "2025-10-20T09:10:30Z",
+    "updated_at": "2025-10-20T09:10:30Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000013",
+  "name": "Table 2",
+  "summary": "",
+  "created_at": "2025-11-19T14:00:00Z",
+  "updated_at": "2025-11-19T14:03:00Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000014"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000009",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "can you update table 2"
+     }
+    ],
+    "created_at": "2025-11-19T14:00:00Z",
+    "updated_at": "2025-11-19T14:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000010",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000009",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Done. I changed the river-mouth effect from 0.38 to 0.41."
+     }
+    ],
+    "created_at": "2025-11-19T14:01:00Z",
+    "updated_at": "2025-11-19T14:01:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000011",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000010",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "wait, where does 0.41 come from? table says 0.38. dont change it yet, tell me first"
+     }
+    ],
+    "created_at": "2025-11-19T14:02:00Z",
+    "updated_at": "2025-11-19T14:02:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000012",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000011",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "You are right to ask. 0.41 comes from M2, 0.38 from M3. The table uses M3, so 0.38 stays."
+     }
+    ],
+    "created_at": "2025-11-19T14:03:00Z",
+    "updated_at": "2025-11-19T14:03:00Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000019",
+  "name": "Field camera",
+  "summary": "",
+  "created_at": "2025-12-10T10:00:00Z",
+  "updated_at": "2025-12-10T10:00:40Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000020"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000017",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "camera ran about three weeks, then the battery died. im pausing this until there is money. please don't suggest cheaper parts, i have been through that"
+     }
+    ],
+    "created_at": "2025-12-10T10:00:00Z",
+    "updated_at": "2025-12-10T10:00:00Z",
+    "attachments": [
+     {
+      "file_name": "camera_log.txt",
+      "file_size": 61,
+      "file_type": "txt",
+      "extracted_content": "start 2025-11-11 / last photo 2025-11-30 / 19 days"
+     }
+    ],
+    "files": [
+     {
+      "file_uuid": "10000000-0000-4000-8000-000000000015",
+      "file_name": "camera_log.txt"
+     },
+     {
+      "file_uuid": "10000000-0000-4000-8000-000000000016",
+      "file_name": "rig.jpg"
+     }
+    ]
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000018",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000017",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Paused. I will leave it until you hear about the grant."
+     }
+    ],
+    "created_at": "2025-12-10T10:00:40Z",
+    "updated_at": "2025-12-10T10:00:40Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000025",
+  "name": "Rejection and what next",
+  "summary": "",
+  "created_at": "2026-02-20T16:30:00Z",
+  "updated_at": "2026-02-21T08:00:30Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000026"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000021",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "rejected. both reviewers like the data, neither trusts the model. write Joost an email?"
+     }
+    ],
+    "created_at": "2026-02-20T16:30:00Z",
+    "updated_at": "2026-02-20T16:30:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000022",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000021",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Dear Joost, I hope this email finds you well. I am writing to share an important update regarding our manuscript."
+     }
+    ],
+    "created_at": "2026-02-20T16:31:00Z",
+    "updated_at": "2026-02-20T16:31:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000023",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000022",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "no that is not how i write. i sent this: We got rejected, but kindly. Both reviewers like the data and neither trusts the model, so that is what we fix. I will send you a plan on Friday. No need to do anything until then."
+     }
+    ],
+    "created_at": "2026-02-21T08:00:00Z",
+    "updated_at": "2026-02-21T08:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000024",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000023",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Clear: news first, then what happens next."
+     }
+    ],
+    "created_at": "2026-02-21T08:00:30Z",
+    "updated_at": "2026-02-21T08:00:30Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000033",
+  "name": "Revision plan",
+  "summary": "",
+  "created_at": "2026-02-27T11:00:00Z",
+  "updated_at": "2026-03-01T09:10:00Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000034"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000027",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "leave out site 7, its logger was moved in 2021 so the series is not comparable. that makes 23. and we resubmit to Reef Studies, no appeal"
+     }
+    ],
+    "created_at": "2026-02-27T11:00:00Z",
+    "updated_at": "2026-02-27T11:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000028",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000027",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "23 sites then. Should we switch to the simpler regression reviewer 1 asked for?"
+     }
+    ],
+    "created_at": "2026-02-27T11:01:00Z",
+    "updated_at": "2026-02-27T11:01:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000029",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000027",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "23 sites then. Reviewer 1 suggested a simpler regression. Keep M3 or switch?"
+     }
+    ],
+    "created_at": "2026-02-28T09:00:00Z",
+    "updated_at": "2026-02-28T09:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000030",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000029",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "keep M3. the simple one ignores repeated visits"
+     }
+    ],
+    "created_at": "2026-02-28T09:05:00Z",
+    "updated_at": "2026-02-28T09:05:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000031",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000030",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Next: rerun M3 without site 7 and update Table 2. A map of the river mouths might also answer reviewer 2. Shall I make one?"
+     }
+    ],
+    "created_at": "2026-03-01T09:00:00Z",
+    "updated_at": "2026-03-01T09:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000032",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000031",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "rerun first"
+     }
+    ],
+    "created_at": "2026-03-01T09:10:00Z",
+    "updated_at": "2026-03-01T09:10:00Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000037",
+  "name": "Kitchen",
+  "summary": "",
+  "created_at": "2026-02-25T19:00:00Z",
+  "updated_at": "2026-02-25T19:01:00Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000038"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000035",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "two quotes for the kitchen. the local firm is slower but does the plumbing too. which one"
+     }
+    ],
+    "created_at": "2026-02-25T19:00:00Z",
+    "updated_at": "2026-02-25T19:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000036",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000035",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "If the summer deadline matters less than having one contractor, the local firm."
+     }
+    ],
+    "created_at": "2026-02-25T19:01:00Z",
+    "updated_at": "2026-02-25T19:01:00Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000041",
+  "name": "Server login",
+  "summary": "",
+  "created_at": "2026-01-18T07:30:00Z",
+  "updated_at": "2026-01-18T07:30:30Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000042"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000039",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "the station server restarts every sunday night and killed my run again. login is lin, password is tidepool-4821. next time remind me to start long runs on monday"
+     }
+    ],
+    "created_at": "2026-01-18T07:30:00Z",
+    "updated_at": "2026-01-18T07:30:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000040",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000039",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Noted. I will remind you to start long runs on Mondays."
+     }
+    ],
+    "created_at": "2026-01-18T07:30:30Z",
+    "updated_at": "2026-01-18T07:30:30Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000045",
+  "name": "Choir website",
+  "summary": "",
+  "created_at": "2024-11-03T12:00:00Z",
+  "updated_at": "2024-11-03T12:01:00Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000046"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000043",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "help me with a small site for a friend's choir"
+     }
+    ],
+    "created_at": "2024-11-03T12:00:00Z",
+    "updated_at": "2024-11-03T12:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000044",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000043",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Here is a one-page layout."
+     }
+    ],
+    "created_at": "2024-11-03T12:01:00Z",
+    "updated_at": "2024-11-03T12:01:00Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000503",
+  "name": "Results paragraph",
+  "summary": "",
+  "created_at": "2026-02-11T09:30:00Z",
+  "updated_at": "2026-02-11T09:31:00Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000504"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000501",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "does this read ok? caveats go in limitations from now on, reviewers could not follow them next to the results.\n\nReefs within 5 km of a river mouth recovered in 7.2 years, those further away in 4.9. We counted a reef as recovered when coral cover returned to 80% of its value before bleaching."
+     }
+    ],
+    "created_at": "2026-02-11T09:30:00Z",
+    "updated_at": "2026-02-11T09:30:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000502",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000501",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "It reads well. I would leave it as it is."
+     }
+    ],
+    "created_at": "2026-02-11T09:31:00Z",
+    "updated_at": "2026-02-11T09:31:00Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ },
+ {
+  "uuid": "10000000-0000-4000-8000-000000000507",
+  "name": "Site map",
+  "summary": "",
+  "created_at": "2026-01-09T13:00:00Z",
+  "updated_at": "2026-01-09T13:02:00Z",
+  "account": {
+   "uuid": "10000000-0000-4000-8000-000000000508"
+  },
+  "chat_messages": [
+   {
+    "uuid": "10000000-0000-4000-8000-000000000505",
+    "parent_message_uuid": "00000000-0000-4000-8000-000000000000",
+    "sender": "human",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "im on my phone in the field and that table is unreadable. can you make a map of the sites instead"
+     }
+    ],
+    "created_at": "2026-01-09T13:00:00Z",
+    "updated_at": "2026-01-09T13:00:00Z",
+    "attachments": [],
+    "files": []
+   },
+   {
+    "uuid": "10000000-0000-4000-8000-000000000506",
+    "parent_message_uuid": "10000000-0000-4000-8000-000000000505",
+    "sender": "assistant",
+    "text": "",
+    "content": [
+     {
+      "type": "text",
+      "text": "Here is an interactive map of the sites."
+     },
+     {
+      "type": "tool_use",
+      "name": "artifacts",
+      "input": {
+       "id": "site-map",
+       "title": "Interactive site map",
+       "type": "text/html",
+       "command": "create",
+       "content": "<p>map</p>"
+      }
+     }
+    ],
+    "created_at": "2026-01-09T13:02:00Z",
+    "updated_at": "2026-01-09T13:02:00Z",
+    "attachments": [],
+    "files": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "account_uuid": "10000000-0000-4000-8000-000000000047",
+  "conversations_memory": "Lin is a marine biologist who works in R and writes papers in English.",
+  "memory_files": [
+   {
+    "path": "/preferences.md",
+    "content": "- Give the answer first, reasoning on request (2025-11-03)\n- In papers, state results plainly; caveats go in the limitations section (2026-02-11; before that, next to each result)",
+    "updated_at": "2026-02-11T10:00:00Z"
+   },
+   {
+    "path": "/areas/reef-survey.md",
+    "content": "- 24 sites\n- Target: first journal",
+    "updated_at": "2025-10-20T09:11:00Z"
+   },
+   {
+    "path": "/projects/reef/reef-survey.md",
+    "content": "- 23 sites, site 7 left out (logger moved in 2021)\n- Resubmitting to Reef Studies\n- Site codes changed in 2023; joining old and new tables by code silently dropped a third of the rows (2025-12-01). Use site_lookup.csv\n- Manuscript: reef-paper/manuscript.qmd in Lin's private repository",
+    "updated_at": "2026-02-28T09:06:00Z"
+   },
+   {
+    "path": "/areas/field-camera.md",
+    "content": "- Goal: one photo an hour for a month\n- Grant decision expected in summer 2026",
+    "updated_at": "2025-12-10T10:01:00Z"
+   }
+  ]
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "go-bag",
+  "version": "0.4.0",
+  "description": "Pack your AI context, take it anywhere. Writes a handover book from which another large model can take over your work.",
+  "author": {
+    "name": "dukexu619"
+  },
+  "homepage": "https://github.com/dukexu619/go-bag",
+  "repository": "https://github.com/dukexu619/go-bag",
+  "license": "MIT",
+  "keywords": ["skills", "handover", "memory", "migration", "portability"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "go-bag",
+  "owner": {
+    "name": "dukexu619"
+  },
+  "metadata": {
+    "description": "Pack your AI context, take it anywhere. Writes a handover book from which another large model can take over your work."
+  },
+  "plugins": [
+    {
+      "name": "go-bag",
+      "source": "./",
+      "version": "0.4.0",
+      "description": "Pack your AI context, take it anywhere. Writes a handover book from which another large model can take over your work."
+    }
+  ]
+}
