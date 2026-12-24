@@ -9,7 +9,7 @@ Change what changed and leave the rest, so that corrections the user made by han
 | A project card | the `as_of` of that card |
 | Everything else | the `as_of` in `START_HERE.md` |
 
-Go by the update times of memory files, chats, project files, documents, the user's skills and scheduled tasks. For an export, run `read_export.py` with `--since`. The day itself counts: work goes on after a book is finished, and the hour is not recorded.
+Go by the update times of memory files, chats, project files, documents, the user's skills and scheduled tasks. For an export, run `read_export.py` with `--since` and the oldest `as_of` of any card. It filters chats only; memory, projects and tasks are always written out in full, so compare their dates yourself. The day itself counts: work goes on after a book is finished, and the hour is not recorded.
 
 ## 2. Check every project in the book
 
@@ -36,23 +36,24 @@ They change too, and no project card shows it. Look in the global preferences, i
 |---|---|
 | A new standing rule | Add it, with date and scope |
 | A rule that replaces an older one | Edit the old line; two versions must not stand side by side |
-| A wish about one piece of work | Put it in that project's card |
+| A wish that holds for one project | Put it in that project's card |
+| A wish about one single thing, such as "make this table landscape" | Nothing |
 | A rule nobody mentioned lately | Nothing. Silence does not end a rule |
 
 Copy the user's skills again if they changed, and compare the scheduled tasks with `toolbox/INDEX.md`.
 
 ## 4. Bring the rest in line
 
-- Look for an answer to every entry in `open-questions.md`. Write the answer into the book and remove the entry. Numbers shift when you do, so cards should name a question, never number it.
+- Look for an answer to every entry in `open-questions.md`. Write the answer into the book and remove the entry. Remove what the cards say about it too. Numbers shift when you do, so cards should name a question, never number it.
 - Add new names to `glossary.md`.
 - Update the project table in `START_HERE.md`, and any exam answer that is no longer true.
 - Read the changed parts against [patterns.md](patterns.md).
 
 ## 5. Check and report
 
-Set `as_of` in each changed card to its newest fact. Set it in `START_HERE.md` to today, but only if you could read every source; otherwise keep the old date, so that the next update looks again.
+Set `as_of` in each changed card to its newest fact. In `START_HERE.md`, set `written` to today. Set `as_of` there to today only if you could read every source; otherwise keep the old date, so that the next update looks again, and say in the note which part is newer.
 
-Run `python scripts/check_book.py handover/`, and rebuild the upload file with `scripts/bundle.py` if the user keeps one.
+Run `python scripts/check_book.py handover/`, and make a new copy with `scripts/bundle.py` if the user keeps one. It lists only the lines the user has not approved before; show them all of those.
 
 Tell the user, short enough to read on a phone: what changed, which rules changed, which projects had nothing new, and what you could not reach.
 

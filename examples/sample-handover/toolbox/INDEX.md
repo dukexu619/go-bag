@@ -2,12 +2,12 @@
 
 ## My own skills
 
-None copied in this sample. A real book keeps each one in `toolbox/skills/`.
+None in this export. A real book keeps each one in `toolbox/skills/`.
 
 ## Scheduled tasks
 
 - **Bleaching alerts**, Mondays 07:00, Europe/Amsterdam. Prompt: "Check the public bleaching alert map for my three regions and tell me only what changed since last week."
 
-## Download by hand
+## Save by hand
 
-- Interactive site map (an artifact; exports contain only its link). Needed for the paper's website.
+- Interactive site map, made in the chat "Site map" on 2026-01-09. The export holds its code; open it once and save a working copy.

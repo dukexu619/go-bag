@@ -10,7 +10,7 @@
     {
       "name": "go-bag",
       "source": "./",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "description": "Pack your AI context, take it anywhere. Writes a handover book from which another large model can take over your work."
     }
   ]

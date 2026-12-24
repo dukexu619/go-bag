@@ -1,6 +1,6 @@
 # Eight ways a handover goes wrong
 
-Summaries written by a model fail in predictable ways. Look for these while reading the finished book. The first four mislead the successor; the rest leave it guessing. Examples are from the invented reef project.
+Summaries written by a model fail in predictable ways. Look for these while reading the finished book. The first four mislead the successor; the rest leave it guessing. Examples are from an invented cookbook project.
 
 ## A. It says something untrue
 
@@ -9,30 +9,30 @@ Summaries written by a model fail in predictable ways. Look for these while read
 Your own proposals sound like plans once they are written down. Check who said it, and whether the user agreed.
 
 **Before**
-> [said 2026-03-01] Add a map of the river mouths for reviewer 2.
+> [said 2026-03-01] Add a chapter on sourdough.
 
 **After**
-> [inferred 2026-03-01] A map of the river mouths might answer reviewer 2. Suggested, not agreed.
+> [inferred 2026-03-01] A sourdough chapter might suit the second half. Suggested, not agreed.
 
 ### 2. The smoothed-over change
 
 "Refined", "adjusted" and "updated" hide that something was reversed. State the old value, the new one and the reason.
 
 **Before**
-> The number of sites was refined during revision.
+> The number of recipes was refined during editing.
 
 **After**
-> 23 sites. It was 24 until site 7 was left out, because its logger was moved in 2021.
+> 40 recipes. It was 48 until Noor cut the eight that need a deep fryer, because most readers have none.
 
 ### 3. The rule without its scope
 
 A wish about one document becomes a law about everything.
 
 **Before**
-> Lin wants caveats kept out of the results.
+> Noor wants no stories.
 
 **After**
-> In papers, keep caveats in the limitations section. (Reef paper)
+> No stories inside the recipe steps; they go in the introduction. (Cookbook)
 
 **Keep** a general rule general when the user said it that way, or said it in several projects.
 
@@ -41,10 +41,10 @@ A wish about one document becomes a law about everything.
 "Never" turns into "prefers not to", and "maybe" into "will". Quote the user when the strength matters.
 
 **Before**
-> Lin prefers to avoid Python where possible.
+> Noor prefers grams where possible.
 
 **After**
-> "R. No Python unless there is no other way."
+> "Grams only. Never cups."
 
 ## B. It says too little to act on
 
@@ -53,40 +53,40 @@ A wish about one document becomes a law about everything.
 A compliment tells the successor nothing to do.
 
 **Before**
-> Lin is a careful scientist who values accuracy.
+> Noor is a careful cook who values precision.
 
 **After**
-> Tell Lin where a new number comes from before changing it in a manuscript.
+> Tell Noor who tested a recipe before changing a quantity in it.
 
 ### 6. The decision without a reason
 
 The successor sees a strange choice and helpfully undoes it.
 
 **Before**
-> Site 7 is excluded.
+> The lentil soup is out.
 
 **After**
-> Site 7 is left out: its logger was moved in 2021, so the series is not comparable.
+> The lentil soup is out: it failed with two of the three test cooks.
 
 ### 7. Time words that expire
 
 "Recently", "next week" and "soon" mean something else on the day the book is read.
 
 **Before**
-> The grant decision is expected soon.
+> The publisher will answer soon.
 
 **After**
-> The grant decision is expected in summer 2026.
+> The publisher answers by June 2026.
 
 ### 8. The name nobody explained
 
 Codes, nicknames and abbreviations are clear to you because you were there. Explain each once, in `glossary.md`.
 
 **Before**
-> Rerun M3 without S7.
+> Send B2 to the Thursday people.
 
 **After**
-> Rerun the recovery model (M3) without site 7.
+> Send the second batch of recipes (B2) to the test cooks, who meet on Thursdays.
 
 ## What to leave alone
 

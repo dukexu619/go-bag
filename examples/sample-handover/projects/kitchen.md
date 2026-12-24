@@ -1,13 +1,13 @@
 ---
-title: Kitchen renovation
+title: Kitchen
 status: active
 scope: personal
 as_of: 2026-02-25
-goal: A new kitchen before the summer.
-next: Choose between the two quotes.
+goal: Choose a firm for the kitchen.
+next: Choose between the two quotes; see open-questions.md.
 sources: [chat 2026-02-25]
 ---
 
-# Kitchen renovation
+# Kitchen
 
 - [said 2026-02-25] Two quotes are in. The local firm is slower but does the plumbing too.

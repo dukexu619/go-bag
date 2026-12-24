@@ -14,6 +14,7 @@ If someone wants a handover book or asks to pack their go bag, use the skill in 
 
 - **No real data.** Everything in `examples/` and `tests/` is invented.
 - **One version.** Keep it equal in `SKILL.md`, both files in `.claude-plugin/` and the top of `CHANGELOG.md`. The tests compare them.
+- **No spoilers.** `examples/made-up-export` is also a test. Examples in the READMEs and in `skills/` come from another invented project, the cookbook.
 - **Both READMEs.** A change in `README.md` goes into `README.zh-CN.md` too.
 - **New rules earn their place.** Name the failure you saw. Prefer sharpening an existing line to adding one.
 - **Works anywhere.** The reader of a book may be any vendor's model. Avoid steps that need one product, except in `sources.md`.
@@ -22,6 +23,7 @@ If someone wants a handover book or asks to pack their go bag, use the skill in 
 
 ```bash
 python -m unittest discover tests
+python -m unittest tests/test_bundle.py   # one part; the four can run side by side
 claude plugin validate .
 ```
 

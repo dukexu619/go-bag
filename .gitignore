@@ -1,9 +1,14 @@
 # Your own book and exports are private. Never commit them here.
-/handover*/
+handover*
+!/examples/sample-handover/
+my-handover*
+交接手册*
 /my-*/
 /work/
+.bundle-reviewed
 *.zip
 *.skill
+manifest.json
 conversations.json
 memories.json
 !/examples/made-up-export/*.json

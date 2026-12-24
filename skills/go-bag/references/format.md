@@ -1,6 +1,6 @@
 # Format
 
-Contents: [tags](#tags) · [frontmatter](#frontmatter) · [START_HERE.md](#start_heremd) · [working-with-me.md](#working-with-memd) · [voice.md](#voicemd) · [pitfalls.md](#pitfallsmd) · [glossary.md](#glossarymd) · [selection.md](#selectionmd) · [project cards](#project-cards) · [open-questions.md](#open-questionsmd) · [toolbox](#toolbox) · [selfcheck](#selfcheck)
+Contents: [tags](#tags) · [private lines](#private-lines) · [frontmatter](#frontmatter) · [START_HERE.md](#start_heremd) · [working-with-me.md](#working-with-memd) · [voice.md](#voicemd) · [pitfalls.md](#pitfallsmd) · [glossary.md](#glossarymd) · [selection.md](#selectionmd) · [project cards](#project-cards) · [open-questions.md](#open-questionsmd) · [toolbox](#toolbox) · [selfcheck](#selfcheck)
 
 Headings and text are in the user's language. File names, frontmatter keys and the three tag words stay in English, because the scripts read them.
 
@@ -18,28 +18,39 @@ The date is when it was said or recorded: `YYYY`, `YYYY-MM`, `YYYY-MM-DD`, or `u
 
 A status table or summary that an assistant wrote is not a record by itself. Check it against the source before tagging it `record`; if you cannot, tag it `inferred`.
 
+A note in saved memory: tag a wish `said` if the note quotes it or gives its date, otherwise `record`. Facts found only there are `record`.
+
+The tag travels with the statement. If the glossary, `START_HERE.md` or a frontmatter line repeats something inferred, say so there: `[inferred 2026-06]`, or "not confirmed".
+
+## Private lines
+
+In any file, end an entry about the user's private life with `(personal)`, written exactly so in every language. `bundle.py --scope work` drops the entry and everything nested in it; after a heading, everything under that heading. A bold line is not a heading: mark each entry below it. `(work)` settles one entry the script would otherwise ask about. Name the card a question belongs to, as in `(projects/kitchen.md)`.
+
 ## Frontmatter
 
 `START_HERE.md`:
 
 ```yaml
 ---
-as_of: 2026-03-02
-owner: Lin
+as_of: 2026-03-01     # sources were read up to this day
+written: 2026-03-02   # the day the book was written or updated
+owner: Noor
 ---
 ```
+
+`as_of` is today if you could read live sources, and the date of the newest item if you worked from an export.
 
 `projects/*.md`:
 
 ```yaml
 ---
-title: Reef survey paper
+title: Cookbook
 status: active        # active | paused | done | idea
 scope: work           # work | personal
 as_of: 2026-03-01     # date of the newest fact in the card
 goal: One sentence.
 next: The next concrete step, with its deadline as YYYY-MM-DD if there is one.
-sources: [memory/reef.md, chat 2026-02-27]
+sources: [memory/cookbook.md, chat 2026-02-27]
 ---
 ```
 
@@ -49,7 +60,7 @@ One key per line. Quote a value that contains a colon.
 
 Under 150 lines, in this order:
 
-1. **Note to the assistant**: what this folder is; read this file, then `working-with-me.md`, then only the card for the task at hand; what the tags mean; what the user says now overrides the book; when the book is silent, say so and ask.
+1. **Note to the assistant**: what this folder is; when it was written and how far its sources reach; read this file, then `working-with-me.md`, and before starting on a project its card, its entries in `open-questions.md`, and `pitfalls.md`; an open question goes before a next step; what the tags mean; what the user says now overrides the book; when the book is silent, say so and ask.
 2. **Who I am**: three to six lines.
 3. **Rules that matter most**: at most ten, taken from `working-with-me.md`.
 4. **Projects**: a table linking every card, with status, where it stands and the next step. Say how many projects were left out, without naming them.
@@ -79,7 +90,7 @@ A table of the names, codes, nicknames and abbreviations the user uses without e
 ```markdown
 | Term | Meaning | Also called |
 |---|---|---|
-| M3 | The recovery model with site as a random effect | the recovery model |
+| B2 | The second batch of recipes sent to the test cooks | the spring batch |
 ```
 
 Merge different names for the same thing into one row. Skip terms any expert in the field knows.
@@ -91,11 +102,11 @@ One row per project found, including those left out:
 ```markdown
 | Project | In the book | Card | What it is | Last activity |
 |---|---|---|---|---|
-| Reef survey paper | yes | projects/reef-survey-paper.md | Paper on reef recovery | 2026-03 |
-| Choir website | no | | A site for a friend's choir | 2024-11 |
+| Cookbook | yes | projects/cookbook.md | Forty recipes for a small publisher | 2026-03 |
+| Balcony garden | no | | A planting plan | 2024-11 |
 ```
 
-The second column is `yes`, `no` or `undecided`. The file is for the user and for later updates; it stays out of the upload file.
+The second column is `yes`, `no` or `undecided`. The file is for the user and for later updates; it names what was left out, so `bundle.py` never copies it. Do not hand over the working folder itself.
 
 ## Project cards
 
@@ -109,11 +120,13 @@ After the frontmatter, five short sections:
 
 When two results seem to disagree, add the sentence that explains how both can hold. Give the few numbers that carry the argument and point to the file with the rest.
 
+If an open question limits the next step, say so in `next` and link `../open-questions.md`.
+
 Paused, done and idea projects need only frontmatter and a few bullets.
 
 ## open-questions.md
 
-A numbered list, most costly wrong guess first. Each entry has three parts: the question in one sentence, what the sources say with dates, and what the successor should do until the user answers.
+A numbered list, most costly wrong guess first. Each entry has three parts: the question in one sentence with the card it concerns, what the sources say with dates, and what the successor should do until the user answers. That last part must agree with `next` in the card.
 
 ## toolbox
 
@@ -125,7 +138,7 @@ A numbered list, most costly wrong guess first. Each entry has three parts: the 
 
 ## selfcheck
 
-`questions.md` opens with "Answer only from the book. If it does not say, answer: not in the book." Then 8 to 10 questions:
+`questions.md` opens with "Answer only from the book. If it does not say, answer: not in the book." Then 8 to 12 questions:
 
 - 2 on working with the user, posed as situations ("The user asks for X. What do you do first?")
 - 3 on where projects stand and what comes next

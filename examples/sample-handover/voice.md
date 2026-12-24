@@ -1,5 +1,7 @@
 # How I write
 
+Use these for style only. Results change; take numbers from the project card.
+
 ## Samples
 
 **Chat, 2025-11-19**
@@ -17,5 +19,5 @@
 ## What to notice
 
 - The news comes first, then what happens next.
-- Short sentences, few adjectives, and numbers instead of "significantly".
+- Short sentences and plain verbs.
 - In chat, no capitals and no greeting.
