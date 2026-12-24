@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 600" role="img" font-family="system-ui,-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title>On the left, three kinds of AI agent. Memory, projects, habits, skills and lessons leave them and go into one open backpack in the middle. On the right, the backpack arrives at another agent, which carries on with the work.</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7fafc"/><stop offset="1" stop-color="#e9f0f6"/></linearGradient>
+<linearGradient id="back" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b608c"/><stop offset="1" stop-color="#1b4263"/></linearGradient>
+<linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c8cbb"/><stop offset="1" stop-color="#2a638f"/></linearGradient>
+<linearGradient id="pocket" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d9bc7"/><stop offset="1" stop-color="#3c7bab"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fa9c9" stop-opacity=".25"/><stop offset="1" stop-color="#2f6f9f"/></linearGradient>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#16324a" flood-opacity=".14"/></filter>
+</defs>
+<rect width="1280" height="600" rx="20" fill="url(#bg)"/>
+<ellipse cx="640" cy="521" rx="215" ry="13" fill="#16324a" opacity=".13"/>
+<rect x="70" y="72" width="218" height="118" rx="12" fill="#fff" stroke="#b9cddd" stroke-width="1.5" filter="url(#soft)"/>
+<circle cx="88" cy="89" r="4" fill="#c6d5e1"/>
+<circle cx="102" cy="89" r="4" fill="#c6d5e1"/>
+<circle cx="116" cy="89" r="4" fill="#c6d5e1"/>
+<rect x="174" y="106" width="96" height="24" rx="12" fill="#2f6f9f"/><rect x="88" y="138" width="126" height="12" rx="6" fill="#dbe7f1"/><rect x="88" y="158" width="92" height="12" rx="6" fill="#dbe7f1"/>
+<rect x="104" y="218" width="218" height="118" rx="12" fill="#1d3448" stroke="#1d3448" stroke-width="1.5" filter="url(#soft)"/>
+<circle cx="122" cy="235" r="4" fill="#55708a"/>
+<circle cx="136" cy="235" r="4" fill="#55708a"/>
+<circle cx="150" cy="235" r="4" fill="#55708a"/>
+<path d="M124 262l11 9-11 9" fill="none" stroke="#8fd3bd" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M146 281h22" stroke="#8fd3bd" stroke-width="3.5" stroke-linecap="round"/><rect x="124" y="298" width="132" height="8" rx="4" fill="#3d5870"/><rect x="124" y="313" width="84" height="8" rx="4" fill="#3d5870"/>
+<rect x="70" y="364" width="218" height="118" rx="12" fill="#fff" stroke="#b9cddd" stroke-width="1.5" filter="url(#soft)"/>
+<circle cx="88" cy="381" r="4" fill="#c6d5e1"/>
+<circle cx="102" cy="381" r="4" fill="#c6d5e1"/>
+<circle cx="116" cy="381" r="4" fill="#c6d5e1"/>
+<rect x="104" y="424.0" width="7" height="14" rx="3.5" fill="#7fa9c9"/>
+<rect x="120" y="416.0" width="7" height="30" rx="3.5" fill="#2f6f9f"/>
+<rect x="136" y="408.0" width="7" height="46" rx="3.5" fill="#2f6f9f"/>
+<rect x="152" y="418.0" width="7" height="26" rx="3.5" fill="#7fa9c9"/>
+<rect x="168" y="404.0" width="7" height="54" rx="3.5" fill="#2f6f9f"/>
+<rect x="184" y="413.0" width="7" height="36" rx="3.5" fill="#2f6f9f"/>
+<rect x="200" y="421.0" width="7" height="20" rx="3.5" fill="#7fa9c9"/>
+<rect x="216" y="410.0" width="7" height="42" rx="3.5" fill="#2f6f9f"/>
+<rect x="232" y="419.0" width="7" height="24" rx="3.5" fill="#2f6f9f"/>
+<rect x="248" y="425.0" width="7" height="12" rx="3.5" fill="#7fa9c9"/>
+<path d="M300 131C400 118 430 92 520 118" fill="none" stroke="url(#fade)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<path d="M334 277C400 277 420 196 498 178" fill="none" stroke="url(#fade)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<path d="M300 423C392 414 396 262 486 226" fill="none" stroke="url(#fade)" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<g transform="translate(392 112) rotate(-8)"><rect x="-23" y="-25" width="46" height="50" rx="8" fill="#fff" stroke="#2f6f9f" stroke-width="2" filter="url(#soft)"/><g transform="scale(.82)"><g fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-13-15h20a6 6 0 0 1 6 6v24h-21a5 5 0 0 1-5-5z"/><path d="M-13 10a5 5 0 0 1 5-5h21"/><path d="M-5-7h10"/></g></g></g>
+<g transform="translate(400 246) rotate(7)"><rect x="-23" y="-25" width="46" height="50" rx="8" fill="#fff" stroke="#2f9e7d" stroke-width="2" filter="url(#soft)"/><g transform="scale(.82)"><g fill="none" stroke="#2f9e7d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 12v-25h11l4 5h17v20z"/><path d="M-16-2h32"/></g></g></g>
+<g transform="translate(388 352) rotate(-6)"><rect x="-23" y="-25" width="46" height="50" rx="8" fill="#fff" stroke="#e0902f" stroke-width="2" filter="url(#soft)"/><g transform="scale(.82)"><g fill="none" stroke="#e0902f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0-15 16 13h-32z"/><path d="M0-4v8"/><path d="M0 8.6v.1"/></g></g></g>
+<path d="M490 236C438 262 428 398 474 470" fill="none" stroke="#1b4263" stroke-width="25" stroke-linecap="round"/><path d="M490 236C438 262 428 398 474 470" fill="none" stroke="#3f7cab" stroke-width="2.5" stroke-dasharray="7 7"/>
+<path d="M790 236C842 262 852 398 806 470" fill="none" stroke="#1b4263" stroke-width="25" stroke-linecap="round"/><path d="M790 236C842 262 852 398 806 470" fill="none" stroke="#3f7cab" stroke-width="2.5" stroke-dasharray="7 7"/>
+<path d="M598 70V52a22 22 0 0 1 22-22h40a22 22 0 0 1 22 22v18" fill="none" stroke="#1b4263" stroke-width="13" stroke-linecap="round"/>
+<path d="M452 300V176C452 104 512 62 586 62H694C768 62 828 104 828 176V300Z" fill="url(#back)"/>
+<path d="M468 300V180C468 114 522 78 590 78H690C758 78 812 114 812 180V300" fill="none" stroke="#5f93b8" stroke-width="2" stroke-dasharray="7 7" opacity=".7"/>
+<g transform="translate(496 250) rotate(-11)"><rect x="-43" y="-94" width="86" height="230" rx="11" fill="#fff" stroke="#2f6f9f" stroke-width="2.2" filter="url(#soft)"/><rect x="-43" y="-94" width="86" height="10" rx="5" fill="#2f6f9f"/><g transform="translate(-7 -50)"><g fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-13-15h20a6 6 0 0 1 6 6v24h-21a5 5 0 0 1-5-5z"/><path d="M-13 10a5 5 0 0 1 5-5h21"/><path d="M-5-7h10"/></g></g><text x="-7" y="-6" text-anchor="middle" font-size="15.5" font-weight="650" fill="#16324a">Memory</text></g>
+<g transform="translate(784 250) rotate(11)"><rect x="-43" y="-94" width="86" height="230" rx="11" fill="#fff" stroke="#e0902f" stroke-width="2.2" filter="url(#soft)"/><rect x="-43" y="-94" width="86" height="10" rx="5" fill="#e0902f"/><g transform="translate(7 -50)"><g fill="none" stroke="#e0902f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M0-15 16 13h-32z"/><path d="M0-4v8"/><path d="M0 8.6v.1"/></g></g><text x="7" y="-6" text-anchor="middle" font-size="15.5" font-weight="650" fill="#16324a">Lessons</text></g>
+<g transform="translate(567 225) rotate(-5.5)"><rect x="-43" y="-94" width="86" height="230" rx="11" fill="#fff" stroke="#2f9e7d" stroke-width="2.2" filter="url(#soft)"/><rect x="-43" y="-94" width="86" height="10" rx="5" fill="#2f9e7d"/><g transform="translate(-6 -50)"><g fill="none" stroke="#2f9e7d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 12v-25h11l4 5h17v20z"/><path d="M-16-2h32"/></g></g><text x="-6" y="-6" text-anchor="middle" font-size="15.5" font-weight="650" fill="#16324a">Projects</text></g>
+<g transform="translate(713 225) rotate(5.5)"><rect x="-43" y="-94" width="86" height="230" rx="11" fill="#fff" stroke="#2f6f9f" stroke-width="2.2" filter="url(#soft)"/><rect x="-43" y="-94" width="86" height="10" rx="5" fill="#2f6f9f"/><g transform="translate(6 -50)"><g fill="none" stroke="#2f6f9f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10-14a9 9 0 0 0-11 12l-13 13 5 5 13-13a9 9 0 0 0 12-11l-6 5-5-1-1-5z"/></g></g><text x="6" y="-6" text-anchor="middle" font-size="15.5" font-weight="650" fill="#16324a">Skills</text></g>
+<g transform="translate(640 216) rotate(0)"><rect x="-43" y="-94" width="86" height="230" rx="11" fill="#fff" stroke="#1f4a6e" stroke-width="2.2" filter="url(#soft)"/><rect x="-43" y="-94" width="86" height="10" rx="5" fill="#1f4a6e"/><g transform="translate(0 -50)"><g fill="none" stroke="#1f4a6e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-15-9h30M-15 9h30"/><circle cx="-4" cy="-9" r="5" fill="#fff"/><circle cx="6" cy="9" r="5" fill="#fff"/></g></g><text x="0" y="-6" text-anchor="middle" font-size="15.5" font-weight="650" fill="#16324a">Habits</text></g>
+<path d="M446 262C520 292 760 292 834 262V438C834 486 802 516 754 516H526C478 516 446 486 446 438Z" fill="url(#front)" opacity=".93"/>
+<path d="M446 262C520 292 760 292 834 262" fill="none" stroke="#173a57" stroke-width="7" stroke-linecap="round"/><path d="M450 273C524 302 756 302 830 273" fill="none" stroke="#a8cbe3" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M462 300V436C462 476 488 500 530 500H750C792 500 818 476 818 436V300" fill="none" stroke="#a8cbe3" stroke-width="2" stroke-dasharray="7 7" opacity=".65"/>
+<rect x="518" y="346" width="244" height="136" rx="22" fill="url(#pocket)" stroke="#245a84" stroke-width="2"/>
+<path d="M534 378H746" stroke="#173a57" stroke-width="6" stroke-linecap="round"/><path d="M534 378H746" stroke="#a8cbe3" stroke-width="1.6" stroke-dasharray="4 5"/><path d="M728 378v17" stroke="#173a57" stroke-width="5" stroke-linecap="round"/><circle cx="728" cy="401" r="6" fill="#e0902f"/>
+<text x="634" y="442" text-anchor="middle" font-size="31" font-weight="700" letter-spacing="1" fill="#fff">Go Bag</text>
+<path d="M868 330C910 330 916 300 956 300" fill="none" stroke="#2f6f9f" stroke-width="4" stroke-linecap="round"/><path d="M944 287l14 13-14 13" fill="none" stroke="#2f6f9f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="982" y="176" width="234" height="232" rx="12" fill="#fff" stroke="#b9cddd" stroke-width="1.5" filter="url(#soft)"/>
+<circle cx="1000" cy="193" r="4" fill="#c6d5e1"/>
+<circle cx="1014" cy="193" r="4" fill="#c6d5e1"/>
+<circle cx="1028" cy="193" r="4" fill="#c6d5e1"/>
+<rect x="996" y="214" width="206" height="38" rx="14" fill="#2f6f9f"/><text x="1099.0" y="238" text-anchor="middle" font-size="15" fill="#fff">Pick up where we left off.</text>
+<rect x="996" y="266" width="206" height="66" rx="14" fill="#dbe7f1"/><text x="1010" y="293" font-size="15" fill="#16324a">I have read your book.</text><text x="1010" y="317" font-size="15" fill="#16324a">Next: finish section 3.</text>
+<rect x="996" y="354" width="206" height="36" rx="18" fill="#fff" stroke="#b9cddd" stroke-width="1.5"/><circle cx="1182" cy="372" r="11" fill="#2f9e7d"/><path d="M1182 377v-10m-4.500 4.500 4.500-4.500 4.500 4.500" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="196" y="562" text-anchor="middle" font-size="21" font-weight="600" fill="#16324a">The agents you use now</text>
+<text x="640" y="562" text-anchor="middle" font-size="21" font-weight="600" fill="#16324a">Memory and projects, in one bag</text>
+<text x="1099" y="562" text-anchor="middle" font-size="21" font-weight="600" fill="#16324a">Whichever agent is next</text>
+</svg>

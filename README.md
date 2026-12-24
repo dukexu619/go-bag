@@ -2,9 +2,9 @@
 
 **Pack your AI context, take it anywhere.**
 
-A go bag is the bag you pack before you need it. This agent skill packs one for your AI work: it writes what your assistant knows about you and your projects into a handover book, so another model can take over.
+![A backpack with its contents showing: memory, projects, habits, skills and lessons. They come out of the agents you use now, on the left, and go into one bag. On the right, another agent has read the book and carries on.](assets/go-bag.svg)
 
-![On the left, four chat messages from an export. On the right, the two statements the book makes of them: 23 sites, with the reason it was 24 before, tagged as said by the user; and a map, tagged as inferred because the assistant suggested it and the user never agreed.](assets/before-after.svg)
+A go bag is the bag you pack before you need it. This agent skill packs one for your AI work: it writes what your assistant knows about you and your projects into a handover book, so another model can take over.
 
 ```bash
 npx skills add dukexu619/go-bag
@@ -35,6 +35,9 @@ You are asked for two things along the way: which projects to include, and the a
 > Export your data **before** a paid plan ends (Settings › Privacy › Export data). Free-plan exports leave things out, such as scheduled tasks.
 
 ## What it fixes
+
+
+![On the left, four chat messages from an export. On the right, the two statements the book makes of them: 23 sites, with the reason it was 24 before, tagged as said by the user; and a map, tagged as inferred because the assistant suggested it and the user never agreed.](assets/before-after.svg)
 
 The official export keeps everything you ever said, including what you have since changed your mind about. A quick summary has other problems. These are the [eight patterns](skills/go-bag/references/patterns.md) the skill looks for:
 
@@ -91,7 +94,7 @@ Zip the folder `skills/go-bag` and upload it where you manage skills, if your pl
 
 ### Other agents
 
-`npx skills add dukexu619/go-bag` asks which agents to install for. You can also copy `skills/go-bag` into your agent's skill folder.
+`npx skills add dukexu619/go-bag` asks which agents to install for. You can also copy `skills/go-bag` into your agent's skill folder. There, the skill packs what that agent can read: its memory, your chats and your files. The export reader below understands Claude's export only.
 
 ### Without Claude
 
