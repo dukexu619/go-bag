@@ -63,7 +63,7 @@ class Repository(unittest.TestCase):
         def links(name):
             found = re.findall(r"\]\(([^)\s]+)\)", (ROOT / name).read_text(encoding="utf-8"))
             return {t for t in found if not re.match(r"[a-z]+:|#", t)} - {"README.md", "README.zh-CN.md", "assets/before-after.svg", "assets/before-after.zh-CN.svg",
-                                                               "assets/go-bag.svg", "assets/go-bag.zh-CN.svg"}
+                                                               "assets/go-bag.webp", "assets/go-bag.zh-CN.webp"}
         self.assertEqual(links("README.md") ^ links("README.zh-CN.md"), set())
 
     def test_patterns_are_numbered_and_complete(self):

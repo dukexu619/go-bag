@@ -2,7 +2,7 @@
 
 **Pack your AI context, take it anywhere.**
 
-![A backpack with its contents showing: memory, projects, habits, skills and lessons. They come out of the agents you use now, on the left, and go into one bag. On the right, another agent has read the book and carries on.](assets/go-bag.svg)
+![X-ray animation. A notebook, a binder, a watch, a wrench and a first-aid kit fly out of a laptop, a phone and a speaker into a see-through backpack. A scanner labels them memory, projects, habits, skills and lessons. The bag then moves on to another device, which gets to work.](assets/go-bag.webp)
 
 A go bag is the bag you pack before you need it. This agent skill packs one for your AI work: it writes what your assistant knows about you and your projects into a handover book, so another model can take over.
 
@@ -35,7 +35,6 @@ You are asked for two things along the way: which projects to include, and the a
 > Export your data **before** a paid plan ends (Settings › Privacy › Export data). Free-plan exports leave things out, such as scheduled tasks.
 
 ## What it fixes
-
 
 ![On the left, four chat messages from an export. On the right, the two statements the book makes of them: 23 sites, with the reason it was 24 before, tagged as said by the user; and a map, tagged as inferred because the assistant suggested it and the user never agreed.](assets/before-after.svg)
 
