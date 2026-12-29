@@ -2,7 +2,9 @@
 
 **Pack your AI context, take it anywhere.**
 
-An agent skill for people who work with Claude and want to be able to switch. It turns what Claude knows about you and your projects into a folder of plain Markdown, written for the next assistant to continue from. Keep using Claude if you like; the bag is packed either way.
+An agent skill for people who want to be able to switch. It turns what your AI assistant knows about you and your projects into a folder of plain Markdown, written for the next assistant to continue from. Stay where you are if you like; the bag is packed either way.
+
+It follows the open [Agent Skills](https://agentskills.io) format, so it installs into Claude, Codex and other agents. Packing has been tested in Claude only so far.
 
 **DeClaude? Pack first.** Leaving, staying or undecided, your context should be yours to move.
 
@@ -10,13 +12,15 @@ An agent skill for people who work with Claude and want to be able to switch. It
 
 <sub>Product names belong to their owners. This project is not affiliated with them.</sub>
 
-**1. Install.** Send this to Claude, or to another agent that can install skills:
+**1. Install.**
 
-```text
-Please install the skill from https://github.com/dukexu619/go-bag
+```bash
+npx skills add dukexu619/go-bag -g
 ```
 
-**2. Pack.** Say `Pack my go bag.` You choose the projects and answer a few questions.
+In the Claude app, or as a Claude Code plugin: [other ways to install](#installation).
+
+**2. Pack.** Run `/go-bag` in Claude Code or `$go-bag` in Codex. In a chat app, say `Pack my go bag.` You choose the projects and answer a few questions.
 
 **3. Move in, whenever you like.** Give the finished file to another assistant. [How](#moving-in)
 
@@ -27,6 +31,15 @@ Please install the skill from https://github.com/dukexu619/go-bag
 
 ## Usage
 
+Start with the command, then say what you want, for example `/go-bag update my handover book`.
+
+| Where | Command |
+|---|---|
+| Claude Code | `/go-bag` |
+| Claude Code, installed as a plugin | `/go-bag:go-bag` |
+| Codex | `$go-bag` |
+| Chat apps | none; the sentences below are enough |
+
 | What you want | What to say |
 |---|---|
 | A handover book | `Pack my go bag.` |
@@ -35,7 +48,7 @@ Please install the skill from https://github.com/dukexu619/go-bag
 | A copy for another assistant | `Bundle my handover book, work projects only.` |
 | A test of the result | `Give my handover book its exam.` |
 
-In Codex, start with `$go-bag`, for example `$go-bag update my handover book`. Its command line shows the model only the names of skills by default, so a sentence without the name may not start this one.
+In Codex, do use the command. Its command line shows the model only the names of skills by default, so a sentence without the name may not start this one.
 
 **To try it without your own data**, get the made-up export first: `git clone https://github.com/dukexu619/go-bag`. Then open your agent in that folder and say `Write a handover book from examples/made-up-export.`
 
