@@ -6,7 +6,9 @@ An agent skill for people who work with Claude and want to be able to switch. It
 
 **DeClaude? Pack first.** Leaving, staying or undecided, your context should be yours to move.
 
-![X-ray animation. A notebook, a binder, a watch, a wrench and a first-aid kit fly out of a laptop, a phone and a speaker into a see-through backpack. A scanner labels them memory, projects, habits, skills and lessons. The bag then moves on to another device, which gets to work.](assets/go-bag.webp)
+![An open canvas backpack on a station bench, neatly packed with projects, memory, habits and skills. A tag on it says Ready, with October, November and December ticked off. Behind it, four trains named Gemini, Claude, ChatGPT and DeepSeek are waiting. Text: Always packed. Always ready.](assets/go-bag.webp)
+
+<sub>Product names belong to their owners. This project is not affiliated with them.</sub>
 
 **1. Install.** Send this to Claude, or to another agent that can install skills:
 
